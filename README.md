@@ -18,7 +18,7 @@ A terminal "office" where a manager model plans a job, hands the tasks to Claude
 |---|---|
 | **[Asteroid Hazard Predictor](https://github.com/KazooMinions/asteroid)** | Flask app: enter an asteroid's miss distance, speed and size, and a trained classifier says whether it counts as potentially hazardous. |
 | **[Maths Warriors](https://github.com/KazooMinions/mathwarrior)** · [play ↗](https://kazoominions.github.io/mathwarrior/) | Two-player browser game: capture your opponent's d4–d20 dice with strength attacks or arithmetic. |
-| **[StudyTrack](https://github.com/KazooMinions/Study-Trackeroo)** · [open ↗](https://kazoominions.github.io/Study-Trackeroo/) | Study timer in one HTML file: Pomodoro, subjects, daily goals, streaks and a consistency heatmap. |
+| **[StudyCraft](https://github.com/KazooMinions/StudyCraft)** · [open ↗](https://study-tracker-374972838082.asia-southeast1.run.app/) | Minecraft-themed study tracker: focus timer, a GitHub-style heatmap of study hours, stats and a Gemini study companion. React + TypeScript + Firebase. |
 
 ### Tools
 
